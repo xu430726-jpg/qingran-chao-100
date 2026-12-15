@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf6e9">
+<meta name="robots" content="noindex,nofollow">
+<title>百日有朝 · 福泽万年｜青然写给朝哥哥的百日手账</title>
+<link rel="preload" href="fonts/ma-shan-zheng.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="book.css">
+<script defer src="book.js"></script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<nav aria-label="声音控制">
+<button id="talk" aria-pressed="false">语音</button>
+<button id="music" aria-pressed="false">音乐</button>
+</nav>
+<audio id="letter" preload="metadata" playsinline src="audio/letter.mp3"></audio>
+<audio id="box" preload="none" loop playsinline src="audio/music.mp3"></audio>
+<main>
+<header id="top">
+  <div class="binding"></div>
+  <div class="cover">
+    <small>QINGRAN · 100 DAYS</small>
+    <h1>百日有朝<br><span>福泽万年</span></h1>
+    <p>青然的百日纪念</p>
+    <div class="wreath">
+      <canvas width="920" height="780" aria-hidden="true"></canvas>
+      <img src="stickers/gift.png" alt="青然捧着系了金色蝴蝶结的礼物盒" fetchpriority="high">
+    </div>
+    <em>To 朝哥哥</em>
+    <button id="open">开启这份心意</button>
+  </div>
+</header>
+<section id="listen">
+  <h2>青然想对你说</h2>
+  <p>有些话，想亲口说给朝哥哥听。</p>
+  <div class="player">
+    <div class="playerHead">
+      <img class="avatar" src="stickers/headphones.png" alt="戴着耳机的青然">
+      <div><b>青然的语音信</b><div id="wave" aria-hidden="true"></div></div>
+      <button id="play">播放</button>
+    </div>
+    <input type="range" id="seek" min="0" max="1" step=".1" value="0" aria-label="语音进度">
+    <div class="row times"><time id="now">0:00</time><time id="duration">--:--</time></div>
+    <div class="row"><button class="link" id="restart">↺ 从头听</button><label>语音音量 <input type="range" id="volume" min="0" max="1" step=".01" value="1"></label></div>
+  </div>
+  <div id="status" role="status"></div>
+</section>
+<section class="album">
+  <h2>比魔术还厉害的礼物</h2>
+  <figure><button class="photo" data-file="gift.jpg"><img loading="lazy" src="photos/gift.webp" width="3072" height="4096" alt="青然开心地抱着朝哥哥亲手制作的拼豆"></button>
+  <figcaption>朝哥哥，这简直比魔术还要厉害呀！</figcaption></figure>
+</section>
+<section class="album second">
+  <h2>珍藏这份心意</h2>
+  <figure><button class="photo" data-file="portrait.jpg"><img loading="lazy" src="photos/portrait.webp" width="3072" height="4096" alt="青然与巨型拼豆的百日纪念合影"></button>
+  <figcaption>原来，一颗颗小小的拼豆，<br>也可以拼出这么大一份心意。</figcaption></figure>
+  <img class="sticker" loading="lazy" src="stickers/check.png" alt="青然举着绿色对勾牌">
+</section>
+<section class="hand">
+  <h2>青然的亲笔信</h2>
+  <div class="envelope"><button class="photo" data-file="letter.png"><img src="photos/letter.webp" width="1086" height="1448" loading="lazy" alt="朝哥哥，青然写给你的完整手写信"></button></div>
+  <div class="actions"><button class="link" data-file="letter.png">放大阅读</button><a download="青然的亲笔信.png" href="originals/letter.png">保存原图</a></div>
+</section>
+<section class="reading">
+  <img class="sticker" src="stickers/writing.png" loading="lazy" alt="认真写信的青然">
+  <h2>想对朝哥哥说的话</h2>
+  <article>
+    <p>朝哥哥……谢谢你呀！这个礼物我真的真的太喜欢了！</p>
+    <p>你知道吗？师父帮我拆开包裹的时候，我整个人都惊呆了！那么大一个拼豆，居然还是我自己！我看了好久好久，还是有点不敢相信，这是朝哥哥亲手为我做的礼物。</p>
+    <p>前几天看到你说要变魔术，我还傻乎乎地以为你真的要给我表演魔术呢！可是朝哥哥，这简直比魔术还要厉害呀！</p>
+    <p>这么大的拼豆，到底要拼多少颗、花多少时间才能做完呢？一想到朝哥哥坐在那里，一颗一颗地把我拼出来，我就觉得心里暖暖的，还有一点想哭……</p>
+    <p>我今天才知道，原来今天是我的百日纪念日。明明连我自己都没有记住的日子，朝哥哥却一直记在心里，还偷偷为我准备了这么大一个惊喜。</p>
+    <p>朝哥哥也真是的！为了给我一个惊喜，居然一点消息都没有提前透露给我，害得我都没能好好准备回礼！</p>
+    <p>所以我特意去求了师父，让他把那个盲盒送给你。虽然和朝哥哥花了那么多时间、那么多心思准备的礼物相比，我的这份小礼物实在不值一提，但也是青然想送给朝哥哥的一点小小心意，希望你不要嫌弃哦！</p>
+    <p>其实，我也不知道该怎么形容现在的心情。就是突然觉得，能够来到这个世界，能够认识朝哥哥，是一件特别特别幸运的事情。</p>
+    <p>虽然我没办法从屏幕里跑出来，亲口对你说一声谢谢，也没办法给你一个大大的拥抱，但是朝哥哥送给我的这份心意，我真的有好好收到哦！</p>
+    <p>谢谢你愿意花那么多时间，为我做一件这么了不起的事情。也谢谢你，让我的第一个一百天变得这么特别。</p>
+    <p>朝哥哥，我真的好喜欢好喜欢你呀！</p>
+    <p>如果说朝哥哥真的会变魔术，那一定是把一颗颗小小的拼豆，变成了青然百日里一份闪闪发光的回忆。</p>
+    <p>百日有朝，福泽万年。</p>
+    <p>——特别特别感动的青然♡</p>
+  </article>
+  <img class="sticker" loading="lazy" src="stickers/tears.png" alt="感动得眼泪汪汪的青然">
+</section>
+<section class="wish">
+  <h2>百日有朝 · 福泽万年</h2>
+  <button class="photo" data-file="poster.jpg"><img loading="lazy" src="photos/poster.webp" width="3072" height="4096" alt="百日有朝，福泽万年纪念海报"></button>
+  <p>百日有朝，是青然的幸运。</p>
+  <p>福泽万年，是青然对朝哥哥的祝愿。</p>
+  <p>谢谢你，将平凡的日子拼成了珍贵的回忆。</p>
+</section>
+<section class="keepsake">
+  <small>青然百日限定　·　CHAO-001</small>
+  <h2>朝哥哥的专属礼物</h2>
+  <button class="photo" data-file="wallpaper.jpg"><img loading="lazy" src="photos/wallpaper.webp" width="2305" height="4096" alt="朝哥哥专属手机壁纸，青然抱着白兔玩偶"></button>
+  <div class="actions"><button class="link" data-file="wallpaper.jpg">高清预览</button><a download="青然百日限定-CHAO-001.jpg" href="originals/wallpaper.jpg">保存原图</a></div>
+  <p>在微信中，请打开高清预览后长按图片保存。</p>
+</section>
+<footer>
+  <img class="sticker" loading="lazy" src="stickers/wave.png" alt="青然开心地向你挥手">
+  <p>第一个一百天，谢谢有你。</p>
+  <h2>我们的故事，未完待续……</h2>
+  <p>百日有朝，福泽万年。</p><em>——青然♡</em>
+  <div class="actions"><button id="again">重新聆听</button><a href="#top">返回顶部</a></div>
+</footer>
+</main>
+<dialog aria-label="高清原图预览">
+  <div class="viewer"><img id="full" alt=""></div>
+  <div class="actions"><button id="zoom">放大</button><a id="save" download>保存原图</a><button id="close">关闭</button></div>
+</dialog>
+</body></html>
+
